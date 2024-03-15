@@ -1,10 +1,10 @@
 ## Risk management at fintechs ## 
 
-Every company has to manage risk, but some of them more than others. Financial services companies are probably among the most aware of this - along with companies managing critical infrastructure or people’s health - and also among the best equipped for dealing with it. Or are they ?
+Every company has to manage risk, but some of them more than others. Financial services companies are probably among the most aware of this and also among the best equipped for dealing with it. Or are they ?
 
 Sure enough, big banks are used to managing credit risk, but anti money laundering (AML) and transaction fraud are not quite solved problems - notice how much friction your bank has to add when you want to make a large-ish transfer to a new beneficiary, and how even big banks get bashed time and again for failing to enforce AML regulation or facilitate tax evasion.
 
-More importantly, with the recent fintech boom, lots of new actors have entered the market. It’s hardly a secret that fraud risks is real even at day 1 - especially at day 1 - yet this is exactly when the company is poorest in domain expertise and tech team ressources.
+More importantly, with the fintech boom, lots of new actors have entered the market. It’s hardly a secret that fraud risks is real even at day 1 - especially at day 1 - yet this is exactly when the company is poorest in domain expertise and tech team ressources.
 
 And so, we surprisingly regularly see young fintech companies that kickstart their anti-fraud and AML tools by running a set of scheduled - or even manual - SQL queries in their data warehouse, or their main database, to alert them on fraud schemas they’ve previously observed.
 In fact, for full transparency, I’ve been exactly in that position, some 6 years ago at Shine (a french neobank for freelancers & SMBs).
@@ -19,7 +19,7 @@ This is is kind of obvious. By construction, running queries to analyze patterns
 
 And to be fair, that was probably ok until not so long ago, as the industry standard was not yet on instantaneous transactions. Sure, your customer could have their account taken over, but you could always review their outgoing transfers overnight, and any new credit card ordered would only arrive by post days later.
 
-Now, with [instant SEPA transfers becoming a standard](https://www.consilium.europa.eu/en/press/press-releases/2024/02/26/council-adopts-regulation-on-instant-payments/) and virtual credit cards added to a Google/Apple Pay wallet, the risk is real time by nature. And as that became clearer, legislators have also made it clearer that the bank is usually on the hook if they can’t provide rock-solid proof that the customer was negligent with their account’s security.
+Now, with [instant transfers becoming a standard](https://www.consilium.europa.eu/en/press/press-releases/2024/02/26/council-adopts-regulation-on-instant-payments/) and virtual credit cards added to a Google/Apple Pay wallet, the risk is real time by nature. And as that became clearer, legislators have also made it clearer that the bank is usually on the hook if they can’t provide rock-solid proof that the customer was negligent with their account’s security.
 
 ### No audit trail and explainability
 AML is slightly less exposed to a system's "real timeness" - or lack thereof. It is less critical that money is stopped immediately, and more important that networks are detected and dismantled.
@@ -67,4 +67,4 @@ Worse, the monitoring effort of a tech product will usually not increase linearl
 
 Meanwhile, you teams will have built their work processes around the tool you built, and are likely to push back against the removal of features - let alone a switch to third party tooling - out of a force of habit.
 
-So in a nutshell: as a developer, data engineer, or similar role, you have a long term interest in investing in a specialized tool that you can connect to, and avoid the slippery slope of in-house development.
+So in a nutshell: as a developer, data engineer, or similar role, you have a long term interest in investing in a specialized tool that you can connect to, and avoid the slippery slope of in-house development. Your product value comes from the detection (the rules and model), not the platform to run it. 
