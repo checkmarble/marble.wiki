@@ -1,0 +1,3 @@
+[Marble](https://www.checkmarble.com/) is an open-source rule engine for fraud detection and anti-money laundering. We have usecases for transaction monitoring, client risk scoring, but also marketplaces, telecoms...
+
+Marble is a great place to start if you are hesitating between building your own solution and buying off the shelf.
