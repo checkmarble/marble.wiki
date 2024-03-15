@@ -38,7 +38,7 @@ Now, from a technical point of view this means one of the following:
 - Add an orchestration layer that combines intermediate outputs - and observe how the nice, simple tool from the beginning is turning into an increasingly complex product in the product
 
 ###  Limitations on the expressivity of SQL
-SQL is a great language to query data, and will go a long way for many applications. But some things are just best done « in the code » after having pulled data from the database. To convince yourself, just try to express "at any point of time, the customer’s total transactions over a rolling period of 48 hours was larger than X" in SQL (it’s possible, but you’ll find it’s really awkward and under-performant *footnote).
+SQL is a great language to query data, and will go a long way for many applications. But some things are just best done « in the code » after having pulled data from the database. To convince yourself, just try to express "at any point of time, the customer’s total transactions over a rolling period of 48 hours was larger than X" in SQL (it’s possible, but you’ll find it’s really awkward and under-performant [footnote 1]).
 
 Not to mention doing things like string manipulation in SQL. (Yes, you can sometimes inject python or js code into your [data warehouse engine](https://cloud.google.com/bigquery/docs/user-defined-functions) - but is it really the way you want to scale your codebase?).
 
@@ -68,3 +68,5 @@ Worse, the monitoring effort of a tech product will usually not increase linearl
 Meanwhile, you teams will have built their work processes around the tool you built, and are likely to push back against the removal of features - let alone a switch to third party tooling - out of a force of habit.
 
 So in a nutshell: as a developer, data engineer, or similar role, you have a long term interest in investing in a specialized tool that you can connect to, and avoid the slippery slope of in-house development. Your product value comes from the detection (the rules and model), not the platform to run it. 
+
+[1]: You could group the rows by small enough buckets, intercalate any empty buckets for every customer, and then you can use SQL window functions to do running sums filtered in date ranges. But it's neither elegant nor maintainable nor performant.
