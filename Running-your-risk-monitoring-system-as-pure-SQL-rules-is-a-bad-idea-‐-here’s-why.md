@@ -9,7 +9,7 @@ More importantly, with the fintech boom, lots of new actors have entered the mar
 And so, we surprisingly regularly see young fintech companies that kickstart their anti-fraud and AML tools by running a set of scheduled - or even manual - SQL queries in their data warehouse, or their main database, to alert them on fraud schemas they’ve previously observed.
 In fact, for full transparency, I’ve been exactly in that position, some 6 years ago at Shine (a french neobank for freelancers & SMBs).
 
-## But it’s a very bad idea to run your AML & fraud monitoring as SQL rules in your data database
+## But it’s a very bad idea to run your AML & fraud monitoring as SQL rules in your database
 Here’s a recap of why.
 
 First, start with the issues from the compliance or operation’s team point of view:
